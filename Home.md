@@ -1,1 +1,3 @@
-![](https://abload.de/img/simbolofantaminilukfv.jpg)Welcome to the VegetoStats wiki!
+![Logo VegetoStats](https://abload.de/img/simbolofantaminilukfv.jpg)
+
+Benvenuti nella Wiki del fantacalcio più bello del mondo!
